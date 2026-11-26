@@ -1,6 +1,6 @@
 <h2 align="center">Hi, I'm Counter 👋</h2>
 <p align="center">I write Go that runs fleets of PCs and talks TLS exactly like Chrome.</p>
-<p align="center"><img alt="Discord: profi69" src="https://img.shields.io/badge/Discord-thc__v-5865F2?style=for-the-badge&logo=discord&logoColor=white"></p>
+<p align="center"><img alt="Discord: profi69" src="https://img.shields.io/badge/Discord-counter69-5865F2?style=for-the-badge&logo=discord&logoColor=white"></p>
 
 ### 🧑‍💻 About me
 
